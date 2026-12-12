@@ -913,6 +913,7 @@ External Guides:
     - [[https://github.com/chep/copilot-chat.el][copilot-chat.el]] - Chat with Github Copilot
     - [[https://github.com/stevemolitor/claude-code.el][claude-code.el]] - An Emacs interface for Claude Code CLI.
     - [[https://github.com/editor-code-assistant/eca-emacs][eca-emacs]] - AI pair programming capabilities for Emacs
+    - [[https://github.com/ChyuWei/herdrel][herdrel]] - Manage coding agents in persistent Herdr Core terminals from Emacs.
 
 ** Session management
 

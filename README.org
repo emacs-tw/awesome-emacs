@@ -1227,6 +1227,7 @@ For additional git-related emacs packages to use or to get inspiration from, tak
    - [[https://github.com/alphapapa/ts.el][ts.el]] - A timestamp and date-time library for Emacs.
    - [[https://github.com/radian-software/el-patch][el-patch]] - Future-proof your Emacs Lisp customizations and automatically notify you about upstream changes that might break your hacks.
    - [[https://github.com/rougier/svg-lib][SVG Library]] - A small Emacs library to create and display various SVG objects, namely tags, progress bars, progress pies, and icons. Each object is guaranteed to fit nicely in a text buffer ensuring width is an integer multiple of character width.
+   - [[https://github.com/Autotouch-AI/autotouch.el][autotouch.el]] - Official Emacs Lisp client library and interactive lookup commands for the [[https://www.autotouch.ai][Autotouch AI]] REST API.
 
 ** Theme
 

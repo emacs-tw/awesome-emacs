@@ -907,6 +907,7 @@ External Guides:
 
 *** AI assistant programming
 
+    - [[https://github.com/MatthewZMD/aidermacs][aidermacs]] - AI pair programming in Emacs, integrating the Aider CLI for editing code with LLMs.
     - [[https://github.com/tninja/aider.el][aider.el]] - aider (AI Pair Programming) Inside Emacs
     - [[https://github.com/lanceberge/elysium][elysium]] - Automatically apply AI-generated changes as you code with GPTel
     - [[https://github.com/emacs-openai/codegpt][codegpt]] - Use GPT-3 inside Emacs

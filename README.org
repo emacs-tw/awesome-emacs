@@ -1272,6 +1272,7 @@ For additional git-related emacs packages to use or to get inspiration from, tak
    - [[https://github.com/ledger/ledger-mode][ledger-mode]] - Plain text double-entry accounting in Emacs with [[https://ledger-cli.org/][ledger]].
    - [[https://github.com/narendraj9/hledger-mode][hledger-mode]] - A mode for writing [[https://hledger.org/][hledger]] journals with a set of useful reports.
    - [[https://github.com/kickingvegas/casual/blob/main/docs/calc.org][Casual Calc]] - a Transient user interface for Calc. Included in [[https://github.com/kickingvegas/casual][Casual]].
+   - [[https://github.com/dunwar/receipt-calc][receipt-calc]] - Receipt totals in integer cents: tax after discount, half-up rounding, partial payments and change.
 
 ** Fun
 

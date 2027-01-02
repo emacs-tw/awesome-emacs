@@ -1266,6 +1266,7 @@ For additional git-related emacs packages to use or to get inspiration from, tak
    - [[https://github.com/ravicious/taggie][taggie]] - Audio tag editor.
    - [[https://github.com/mihaiolteanu/versuri][versuri]] - Lyrics.
    - [[https://github.com/lujun9972/podcaster][podcaster]] - Podcast client.
+   - [[https://github.com/kantiai/kanti-tts.el][kanti-tts.el]] - Reads regions, errors and finished compilations aloud with a small offline English voice.
 
 ** Finance
 
